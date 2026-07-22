@@ -1,4 +1,13 @@
 # Python_DSA
+steps to follow every day
+#note: if it is personal laptop :you can skip this
+1.start(window search)-> windows crendential manager->remove github login (if it is there or leave move to second step)
+2.In cmd
+git config --global --unset user.name
+git config --global --unset user.email
+git config --global --unset user.name "your name"
+git config --global --unset user.email "your email" 
+
 # errors
 Value Error-data type mismatch
 Type Error-operations on incompatible types
